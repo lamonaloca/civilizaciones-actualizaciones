@@ -1,6 +1,16 @@
-# Actualizaciones de Civilizaciones
+# Actualizaciones de Evo Cities
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
+
+## 0.6.0
+
+- El juego pasa a llamarse Evo Cities.
+- Barras sobre los edificios con lo que se está creando: ciudadano en amarillo, soldado en rojo, barco en azul y tecnología en violeta.
+- Cola de construcción: con Mayús pulsada, los obreros levantan los edificios uno tras otro.
+- Mercado por parejas: cada recurso en su columna, arriba se vende y abajo se compra.
+- Punto de reunión: con un edificio elegido, el botón derecho marca con una banderola adónde van los que salgan.
+- Los techos conservan el color de tu civilización en todas las edades.
+- Ya no se puede sacar hierro antes de conocerlo, y guardar la batalla no para el juego.
 
 ## 0.5.0
 
