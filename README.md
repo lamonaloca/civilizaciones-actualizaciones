@@ -2,6 +2,13 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.8.0
+
+- Centros del pueblo: funda hasta 3 desde la Edad del bronce; cada uno sube 20 la población máxima.
+- Barcos nuevos en las diez edades, de canoas a cruceros del Futuro, con velas, torres, tablazón y espuma.
+- Arreglados los barcos que se veían transparentes.
+- La ropa es de tela y de cuero: ya no lleva la textura de la piel.
+
 ## 0.7.0
 
 - Cuatro edades nuevas: Era industrial, Era eléctrica, Era digital y Futuro, con ocho edificios nuevos, lanzacohetes, cazas, bombarderos, drones y naves nodriza.
