@@ -2,6 +2,16 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.7.0
+
+- Cuatro edades nuevas: Era industrial, Era eléctrica, Era digital y Futuro, con ocho edificios nuevos, lanzacohetes, cazas, bombarderos, drones y naves nodriza.
+- Cuatro saberes propios más para cada civilización: ya son diez.
+- Rivales mucho más listos: planifican, ahorran, eligen tropas contra las tuyas, atacan en formación y se retiran a tiempo.
+- Las tropas esquivan, persiguen y eligen mejor a quién atacar.
+- Partidas de prueba en el menú: una por edad.
+- Los edificios de los obreros, repartidos en siete pestañas.
+- Arreglado un cierre ocasional al cambiar de edad.
+
 ## 0.6.0
 
 - El juego pasa a llamarse Evo Cities.
