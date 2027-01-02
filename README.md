@@ -2,6 +2,16 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.13.0
+
+- Tropas agresivas, protectoras o pasivas, y cuatro poderes propios para cada héroe de la campaña, con su retrato vivo en el panel
+- Cinemáticas al empezar y al acabar cada acto
+- Refugios: 5 en las torres, 20 en el centro del pueblo y 50 en la Fortaleza, con su cursor
+- Barcos: se acercan más a la orilla, van en formación, se modernizan en el Puerto y pescan con caña
+- Mapas de la campaña más pequeños y paso ligero en los viajes largos
+- Mercado nuevo, hechizos del chamán también en los grupos y tecnologías con un 40 % menos de madera
+- Peces ocultos en lo que no has descubierto y orillas mejor fundidas
+
 ## 0.12.0
 
 - Los retratos de la campaña están vivos: respiran, parpadean y mueven la boca con lo que dicen
