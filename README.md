@@ -2,6 +2,15 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.9.0
+
+- Las murallas caben en cualquier sitio que se pueda pisar (cuestas, vados, entre árboles y pegadas a la montaña) y cierran el paso de verdad
+- Los obreros se quedan quietos al nacer y al acabar una obra, hasta que les mandes algo
+- La ficha de las unidades ya no se cierra sola
+- Cola de 10 por edificio. Con doble clic eliges todos los edificios iguales a la vista, y lo que encargues se reparte entre ellos
+- Rivales más fáciles en todos los niveles, sobre todo en Fácil
+- Más protección contra cierres de golpe al empezar una batalla
+
 ## 0.8.0
 
 - Centros del pueblo: funda hasta 3 desde la Edad del bronce; cada uno sube 20 la población máxima.
