@@ -2,6 +2,13 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.12.0
+
+- Los retratos de la campaña están vivos: respiran, parpadean y mueven la boca con lo que dicen
+- Cada frase tiene su expresión: enfado, pena, burla, miedo, sorpresa y otras
+- Cicatrices de guerra en Junco, Encina, Abrojo, Ascua y Hocico
+- El retrato de quien habla es más grande
+
 ## 0.11.0
 
 - El mapa empieza por descubrir y se va viendo al recorrerlo
