@@ -2,6 +2,14 @@
 
 De aquí se actualiza el juego él solo, desde el apartado de abajo a la derecha de su menú. No hay que descargar nada a mano.
 
+## 0.10.0
+
+- Campaña: La última gota. Diez actos con los Clorianos, de la Prehistoria al Futuro; los tres primeros enseñan a jugar
+- Cada acto tiene su misión, su historia y su tope de edad, con aliados, ataques y personajes que hablan
+- La crónica: la historia que une a las doce civilizaciones
+- Los actos se pueden probar sueltos desde Partidas de prueba
+- Arreglado: al continuar una batalla, los obreros ya no se quedan parados
+
 ## 0.9.0
 
 - Las murallas caben en cualquier sitio que se pueda pisar (cuestas, vados, entre árboles y pegadas a la montaña) y cierran el paso de verdad
